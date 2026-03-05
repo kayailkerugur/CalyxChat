@@ -25,7 +25,7 @@ struct CalyxChatApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TabsView()
         }
         .modelContainer(sharedModelContainer)
     }
